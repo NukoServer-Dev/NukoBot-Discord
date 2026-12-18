@@ -77,7 +77,7 @@ class EmojisCog(commands.Cog):
                 description=f"{emoji} {user.mention}のアバター絵文字を作成しました。",
                 color=discord.Color.blue()
             ),
-            view=DeleteMyEmoji(str(interaction.user.id), str(user.id), emoji)
+            view=DeleteMyEmoji([str(interaction.user.id), str(user.id)], emoji)
         )
 
 
